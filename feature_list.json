@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "category": "ingestion-basic",
+    "description": "User can paste raw text to create an article",
+    "steps": [
+      "Frontend shows text input form",
+      "POST /articles creates article record",
+      "raw_content stored in DB",
+      "Article appears in list"
+    ],
+    "passes": false
+  }
+]
